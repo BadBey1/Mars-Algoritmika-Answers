@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "MarsAlgoritmika Answers",
+  "version": "1.0",
+  "description": "Gives you the answers to the MarsAlgoritmika tasks",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "main.html"
+  }
+}
